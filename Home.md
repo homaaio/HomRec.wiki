@@ -3,7 +3,7 @@
 
 ### Wiki Contents:
 
-- **[System Requirements](url)**
+- **[System Requirements](https://github.com/homaaio/HomRec/wiki/System-Requirements)**
 
 - **[Installation](url)**
 
