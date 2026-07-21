@@ -5,13 +5,9 @@
 
 - **[System Requirements](https://github.com/homaaio/HomRec/wiki/System-Requirements)**
 
-- **[Installation](url)**
+- **[Installation](https://github.com/homaaio/HomRec/wiki/Installation)**
 
-- **[Activation](url)**
-
-- **[Settings (Video & Audio)](url)**
-
-- **[Hotkeys](url)**
+- **[Hotkeys](https://github.com/homaaio/HomRec/wiki/Hotkeys)**
 
 - **[Troubleshooting](url)**
 
