@@ -16,4 +16,4 @@
 **Note**
 A more powerful processor and a video card with hardware encoding support (NVENC, AMD VCE, or Intel QSV) are recommended for recording high-resolution screens (1080p or higher) or 60 FPS footage.
 
-If your PC is below the requirements listed above, but the program launches and works perfectly, please contact me for a correction. Your feedback will help make the system requirements more accurate for other users.
+If your PC is below the requirements listed above, but the program launches and works perfectly, please **[contact me](https://github.com/homaaio/HomRec/blob/main/SUPPORT.md)** for a correction. Your feedback will help make the system requirements more accurate for other users.
