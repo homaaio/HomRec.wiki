@@ -9,7 +9,7 @@
 
 - **[Hotkeys](https://github.com/homaaio/HomRec/wiki/Hotkeys)**
 
-- **[Troubleshooting](url)**
+- **[Troubleshooting](https://github.com/homaaio/HomRec/wiki/Troubleshooting)**
 
 - **[FAQ](url)**
 
