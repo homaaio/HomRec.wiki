@@ -5,7 +5,7 @@
 
 **Operating System:** Windows 10 **(64-bit)** or later (Windows 11).
 
-**Processor:** Intel Core 2 Duo or equivalent AMD processor.
+**Processor:** Intel Core i3-M370
 
 **Memory:** 2 GB RAM or more recommended.
 
