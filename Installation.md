@@ -8,7 +8,7 @@ This guide will help you install **HomRec** on your Windows PC.
 
 1. Go to the [Releases](https://github.com/homaaio/HomRec/releases) page
 2. Find the latest version (marked **Latest**)
-3. Download **`vX.Y.Z.zip`**
+3. Download **`homrec-vX.Ya-system-x86_64.zip`**
 
 ---
 
