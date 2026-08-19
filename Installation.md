@@ -14,7 +14,7 @@ This guide will help you install **HomRec** on your Windows PC.
 
 ### Installation
 
-1. Extract **`vX.Y.Z.zip`** to any folder (e.g., `C:\HomRec` or `Desktop\HomRec`)
+1. Extract **`.zip`** to any folder (e.g., `C:\HomRec` or `\Desktop\HomRec`)
 2. Open the folder and double-click **`hr.exe`** to run
 3. No installation, no registry changes — everything stays in one folder
 
